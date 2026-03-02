@@ -1,0 +1,37 @@
+:root {
+  --line-green: #06c755;
+  --line-green-dark: #05a847;
+  --bg: #0f0f0f;
+  --surface: #1a1a1a;
+  --card: #242424;
+  --text: #e5e5e5;
+  --text-muted: #a3a3a3;
+  --border: #333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--line-green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#root {
+  min-height: 100vh;
+}
