@@ -147,7 +147,97 @@
   text-decoration: none;
 }
 
-/* Shift detail */
+/* App detail page */
+.app-detail {
+  padding-top: 8px;
+}
+
+.app-detail-back {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  transition: color 0.2s;
+}
+
+.app-detail-back:hover {
+  color: var(--line-green);
+  text-decoration: none;
+}
+
+.app-detail-header {
+  margin-bottom: 16px;
+}
+
+.app-detail-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.app-detail-title-en {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.app-detail-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.app-detail-features {
+  margin-bottom: 24px;
+}
+
+.app-detail-features .section-title {
+  margin-bottom: 12px;
+}
+
+.app-detail-body {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.app-detail-body p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.app-detail-body p:last-of-type {
+  margin-bottom: 0;
+}
+
+.app-detail-body code {
+  background: var(--surface);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.app-detail-cta {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--line-green);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.app-detail-cta:hover {
+  background: var(--line-green-dark);
+  text-decoration: none;
+}
+
+/* Shift detail (legacy, keep for any direct refs) */
 .shift-detail {
   margin-top: 48px;
   padding-top: 32px;
